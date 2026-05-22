@@ -1,0 +1,8 @@
+openai
+openai-agents
+python-dotenv
+pydantic
+fastapi
+uvicorn
+duckduckgo-search
+bs4
